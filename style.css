@@ -1,0 +1,143 @@
+/* --- CSS STYLING --- */
+
+/* Reset default browser */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a24;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Container utama */
+.container {
+    background: #2a2a35;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+    border: 2px solid #3a3a45;
+}
+
+h1 {
+    color: #00ff88;
+    margin-top: 0;
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+/* Tampilan saldo */
+.balance {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    color: #ffd700;
+}
+
+/* Mesin slot */
+.slot-machine {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid #444;
+}
+
+/* Tiap reel (kotak simbol) */
+.reel {
+    width: 80px;
+    height: 80px;
+    background: #fff;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    transition: transform 0.1s;
+}
+
+/* Animasi saat spinning */
+.reel.spinning {
+    animation: spin 0.1s infinite linear;
+}
+
+@keyframes spin {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+
+/* Bagian kontrol (input & tombol) */
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+input[type="number"] {
+    padding: 10px;
+    font-size: 1rem;
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #555;
+    background: #333;
+    color: #fff;
+}
+
+button {
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    background: linear-gradient(45deg, #ff0055, #ff5500);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.2s;
+}
+
+button:hover:not(:disabled) {
+    transform: scale(1.02);
+    box-shadow: 0 0 15px rgba(255, 0, 85, 0.6);
+}
+
+button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+/* Pesan hasil */
+.message {
+    margin-top: 20px;
+    font-size: 1.1rem;
+    min-height: 24px;
+    font-weight: bold;
+}
+
+.win { color: #00ff88; }
+.lose { color: #ff4444; }
+.info { color: #aaa; font-size: 0.9rem; margin-top: 20px; font-style: italic;}
+
+/* Responsif untuk HP */
+@media (max-width: 480px) {
+    .reel {
+        width: 60px;
+        height: 60px;
+        font-size: 2.2rem;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulasi Slot - Edukasi Web</title>
+    <!-- Link ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎰 EDUKASI SLOT 🎰</h1>
+        <div class="balance">Saldo Virtual: <span id="balance">1000</span> Koin</div>
+        
+        <div class="slot-machine">
+            <div class="reel" id="reel1">🍒</div>
+            <div class="reel" id="reel2">🍋</div>
+            <div class="reel" id="reel3">🔔</div>
+        </div>
+
+        <div class="controls">
+            <input type="number" id="betAmount" value="10" min="1" placeholder="Masukkan taruhan">
+            <button id="spinBtn">SPIN!</button>
+        </div>
+
+        <div id="message" class="message"></div>
+        <p class="info">* Ini hanya simulasi frontend untuk belajar logika JS. Tidak ada uang asli.</p>
+    </div>
+
+    <!-- Link ke file JS eksternal (taruh di akhir body biar performa lebih bagus) -->
+    <script src="script.js"></script>
+</body>
+</html>
